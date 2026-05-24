@@ -1,0 +1,6 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#FFF9C4"/>
+  <rect x="55" y="60" width="90" height="70" fill="#F57F17" rx="3"/>
+  <circle cx="100" cy="50" r="8" fill="#FF6F00"/>
+  <text x="100" y="150" font-family="Arial" font-size="12" font-weight="bold" text-anchor="middle" fill="#F57F17">ALLUMETTES</text>
+</svg>

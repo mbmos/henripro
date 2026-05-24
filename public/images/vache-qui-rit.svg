@@ -1,0 +1,8 @@
+<svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+  <rect width="200" height="200" fill="#FFEBEE"/>
+  <circle cx="100" cy="90" r="45" fill="#D32F2F"/>
+  <circle cx="85" cy="80" r="8" fill="white"/>
+  <circle cx="115" cy="80" r="8" fill="white"/>
+  <path d="M85 100 Q100 110 115 100" stroke="white" stroke-width="3" fill="none"/>
+  <text x="100" y="160" font-family="Arial" font-size="9" font-weight="bold" text-anchor="middle" fill="#D32F2F">FROMAGE</text>
+</svg>
